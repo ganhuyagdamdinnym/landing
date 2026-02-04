@@ -1,8 +1,6 @@
-import { Menu } from "lucide-react";
-
 export const Header = () => {
   return (
-    <nav className="sticky top-0 bg-white/80 backdrop-blur-md z-50 border-b border-slate-50">
+    <nav className="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-slate-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         {/* Logo */}
         <div className="flex items-center gap-2 cursor-pointer shrink-0 group">

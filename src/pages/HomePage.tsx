@@ -15,7 +15,7 @@ const AboutPage = () => {
       <Header />
 
       {/* Hero Section Container with Grid Background */}
-     <div className="relative isolate">
+      <div className="relative isolate">
         {/* Background Grid Pattern - Enlarged to 120px */}
         <div className="absolute inset-0 -z-10 h-full w-full bg-white">
           <svg
@@ -25,16 +25,21 @@ const AboutPage = () => {
             <defs>
               <pattern
                 id="grid-pattern-large"
-                width="150" 
-                height="150"
+                width="180"
+                height="180"
                 x="50%"
                 y="-1"
                 patternUnits="userSpaceOnUse"
               >
-                <path d="M.5 150V.5H150" fill="none" />
+                <path d="M.5 180V.5H180" fill="none" />
               </pattern>
             </defs>
-            <rect width="100%" height="100%" strokeWidth="0" fill="url(#grid-pattern-large)" />
+            <rect
+              width="100%"
+              height="100%"
+              strokeWidth="0"
+              fill="url(#grid-pattern-large)"
+            />
           </svg>
         </div>
 
@@ -54,31 +59,51 @@ const AboutPage = () => {
                 санал болгодог.
               </p>
             </div>
-            
+
             <div className="mt-14 flex justify-end gap-8 sm:-mt-44 sm:justify-start sm:pl-20 lg:mt-0 lg:pl-0">
               <div className="ml-auto w-44 flex-none space-y-8 pt-32 sm:ml-0 sm:pt-80 lg:order-last lg:pt-36 xl:order-0 xl:pt-80">
                 <div className="relative">
-                  <img alt="Product delivery" src="https://cdn.shop.mn/landing/about-5.webp" className="aspect-2/3 w-full rounded-xl bg-zinc-900/5 object-cover shadow-lg" />
+                  <img
+                    alt="Product delivery"
+                    src="https://cdn.shop.mn/landing/about-5.webp"
+                    className="aspect-2/3 w-full rounded-xl bg-zinc-900/5 object-cover shadow-lg"
+                  />
                   <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-zinc-900/10 ring-inset"></div>
                 </div>
               </div>
               <div className="mr-auto w-44 flex-none space-y-8 sm:mr-0 sm:pt-52 lg:pt-36">
                 <div className="relative">
-                  <img alt="Product delivery" src="https://cdn.shop.mn/landing/about-2.webp" className="aspect-2/3 w-full rounded-xl bg-zinc-900/5 object-cover shadow-lg" />
+                  <img
+                    alt="Product delivery"
+                    src="https://cdn.shop.mn/landing/about-2.webp"
+                    className="aspect-2/3 w-full rounded-xl bg-zinc-900/5 object-cover shadow-lg"
+                  />
                   <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-zinc-900/10 ring-inset"></div>
                 </div>
                 <div className="relative">
-                  <img alt="Product delivery" src="https://cdn.shop.mn/landing/about-1.webp" className="aspect-2/3 w-full rounded-xl bg-zinc-900/5 object-cover shadow-lg" />
+                  <img
+                    alt="Product delivery"
+                    src="https://cdn.shop.mn/landing/about-1.webp"
+                    className="aspect-2/3 w-full rounded-xl bg-zinc-900/5 object-cover shadow-lg"
+                  />
                   <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-zinc-900/10 ring-inset"></div>
                 </div>
               </div>
               <div className="w-44 flex-none space-y-8 pt-32 sm:pt-0">
                 <div className="relative">
-                  <img alt="Product delivery" src="https://cdn.shop.mn/landing/about-4.webp" className="aspect-2/3 w-full rounded-xl bg-zinc-900/5 object-cover shadow-lg" />
+                  <img
+                    alt="Product delivery"
+                    src="https://cdn.shop.mn/landing/about-4.webp"
+                    className="aspect-2/3 w-full rounded-xl bg-zinc-900/5 object-cover shadow-lg"
+                  />
                   <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-zinc-900/10 ring-inset"></div>
                 </div>
                 <div className="relative">
-                  <img alt="Product delivery" src="https://cdn.shop.mn/landing/about-6.webp" className="aspect-2/3 w-full rounded-xl bg-zinc-900/5 object-cover shadow-lg" />
+                  <img
+                    alt="Product delivery"
+                    src="https://cdn.shop.mn/landing/about-6.webp"
+                    className="aspect-2/3 w-full rounded-xl bg-zinc-900/5 object-cover shadow-lg"
+                  />
                   <div className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-zinc-900/10 ring-inset"></div>
                 </div>
               </div>
@@ -170,7 +195,10 @@ const AboutPage = () => {
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 md:gap-12">
             {team.map((member, index) => (
-              <div key={index} className="flex flex-col items-center text-center group">
+              <div
+                key={index}
+                className="flex flex-col items-center text-center group"
+              >
                 <div className="relative w-28 h-28 md:w-36 md:h-36 mb-6">
                   <div className="absolute inset-0 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full opacity-0 group-hover:opacity-20 blur-xl transition-opacity duration-300"></div>
                   <div className="relative w-full h-full bg-gradient-to-br from-blue-50 to-purple-50 rounded-full flex items-center justify-center border-4 border-white shadow-lg group-hover:shadow-xl group-hover:scale-105 transition-all duration-300 overflow-hidden">
